@@ -1,0 +1,5 @@
+{
+  "name": "Remix: ShoeAlls AI - Smart Healthcare Platform",
+  "description": "AI-powered gait analysis platform for senior healthcare, fall prevention, and early detection of degenerative brain diseases using smart shoe sensor data.",
+  "requestFramePermissions": ["camera"]
+}

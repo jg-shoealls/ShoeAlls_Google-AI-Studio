@@ -1,0 +1,20 @@
+{
+  "name": "슈올즈 스마트 인솔",
+  "short_name": "슈올즈",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://shoealls.com/upload/site/20241030133113_d9feb5cb.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://shoealls.com/upload/site/20241030133113_d9feb5cb.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
